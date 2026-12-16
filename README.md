@@ -4,7 +4,12 @@ Simple Python script to automate ssh commands.
 
 ## Usage
 
-    python ssh_automation.py hosts.txt commands.txt
+    python ssh_automation.py hosts.txt commands.txt [-p port] [--port port] [-k keyfile] [--key keyfile] [-t timeout] [--timeout timeout]
+
+`-p --port` ssh port, default: 22
+`-k --key` ssh private key file
+`-t --timeout` connection and each wait timeout in seconds, default: 30
+
 
 ## hosts.txt
 
