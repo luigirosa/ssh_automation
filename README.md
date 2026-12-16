@@ -28,4 +28,8 @@ The command syntax is:
 - `SND text` sends the text followed by Enter.
 - `SLP milliseconds` pauses for the specified time.
 
-Blank lines and lines beginning with # are ignored. Waits time out after 30 seconds by default; change this with, for example, --timeout 60. Add a final WST or WRX if you need to wait for the last command to complete before the connection closes.
+Blank lines and lines beginning with # are ignored. 
+
+Waits time out after 30 seconds by default; change this with, for example, --timeout 60. 
+
+Add a final WST or WRX if you need to wait for the last command to complete before the connection closes.
